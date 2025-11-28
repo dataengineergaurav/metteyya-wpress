@@ -1,0 +1,15 @@
+# WordPress ignores for repo
+wp-content/uploads/
+wp-content/cache/
+wp-content/upgrade/
+.env
+*.log
+node_modules/
+vendor/
+.DS_Store
+*.sql
+# Local config with secrets
+wp-config.php
+# IDE folders
+.vscode/
+.idea/
